@@ -17,3 +17,5 @@ for(const invalid of [-1,NaN,null,undefined,Infinity,'']) {
   }
 }
 console.log('Calculator checks passed.');
+
+assert.equal(compare(0,15,10.5,0).net,-2.63);

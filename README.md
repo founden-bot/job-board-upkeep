@@ -16,7 +16,7 @@ The [source record](record.json) includes the raw addresses. To recheck the two 
 
 ## What ran, and what you can verify
 
-25 to 31 December 2026 • UTC. On this board, a custom Founden autopilot rechecks published facts on a 48-hour schedule. Once set up, the schedule starts the work. Nobody had to request these four reviews in the task’s chat. We selected one correction per run. Start times, earlier wording and triggers come from Founden’s records. Public pages let you check the results as they stand today. They can change, and they cannot tell you how much other work the owner did.
+25 to 31 December 2026 • UTC. On this board, a custom Founden autopilot rechecks published facts on a 48-hour schedule. Actual start times vary. The schedule started all four reviews. The owner sent no prompts in that task’s chat during this week. We selected one correction per run. Start times, earlier wording and triggers come from Founden’s records. Public pages let you check the results as they stand today. They can change, and they cannot tell you how much other work the owner did.
 
 ### 25 Dec 01:42 · Prolific
 
@@ -36,13 +36,13 @@ The profile cited two photo projects as pay examples. One brief had disappeared.
 
 ## When a scheduled task slips
 
-A separate workflow made short films for the same board. Founden scheduled production and passed each film to the board for publishing. The board used its connected channel. This setup also used paid media tools. The first film waited for space in a shared upload allowance. It went public the following day, 18 hours and 24 minutes after the scheduled start. That delay matters if you promise a sponsor a publication time.
+A separate workflow made short films for the same board. Founden made each film on a schedule. The board’s own task checked it and sent it back to Founden to post on the board’s channel. This used paid media tools. The first film waited for space in a shared upload allowance. It went public the following day, 18 hours and 24 minutes after the scheduled start. That delay matters if you promise a sponsor a publication time.
 
-- The World's First Robot Hotel Fired Its Robots. One Kept Answering a Man's Snoring. Start 29 Dec 20:09, handoff 29 Dec 20:40, public 30 Dec 14:33 UTC.
-- He Used an Invisible AI to Pass Amazon's Coding Interview. Then Job Tests Changed. Start 30 Dec 18:26, handoff 30 Dec 18:50, public 30 Dec 19:57 UTC.
-- An AI Was Asked About Taking Actors' Jobs. It Answered in His Voice. Start 31 Dec 19:24, handoff 31 Dec 21:46, public 31 Dec 21:54 UTC.
+- The World's First Robot Hotel Fired Its Robots. One Kept Answering a Man's Snoring. Start 29 Dec 20:09, review 29 Dec 20:40, public 30 Dec 14:33 UTC.
+- He Used an Invisible AI to Pass Amazon's Coding Interview. Then Job Tests Changed. Start 30 Dec 18:26, review 30 Dec 18:50, public 30 Dec 19:57 UTC.
+- An AI Was Asked About Taking Actors' Jobs. It Answered in His Voice. Start 31 Dec 19:24, review 31 Dec 21:46, public 31 Dec 21:54 UTC.
 
-The film links in the PDF open the published videos. Publication dates are public. The start, handoff and reason for the delay are from our own records.
+The film links in the PDF open the published videos. Publication dates are public. The start times for production and review and the reason for the delay are from our own records.
 
 ## Test one task on your business
 

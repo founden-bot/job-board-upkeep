@@ -60,10 +60,10 @@ blockquote{border-left:3px solid var(--border);padding-left:18px;margin:0}
 </div>
 <div class="surface">
 <h3>Try the Trellis check</h3>
-<p>On page one of the PDF, open the Trellis employer record. Find <strong>applyUrl</strong>, then open the same address via “Apply page”. At our check the record loaded, but the form was gone. Read the closure note under “Board entry”.</p>
+<p>On page one of the PDF, open the Trellis employer record. Find <strong>applyUrl</strong>, then open the same address via “Apply page”. When we checked, the record loaded but the form was gone. Read the closure note under “Board entry”.</p>
 <p class="hint">@@stamp@@. Public pages may change. A missing form alone can be temporary.</p>
 <details><summary>What changed in each review?</summary><div class="group">@@checks@@<p class="hint">@@scope@@</p></div></details>
-<details><summary>What happened when publishing ran late?</summary><div class="group"><p>@@story@@</p>@@films@@<p>@@delay@@</p><p class="hint">You can check the public videos on page two. We recorded the starts, handoffs and reason for the delay.</p></div></details>
+<details><summary>What happened when publishing ran late?</summary><div class="group"><p>@@story@@</p>@@films@@<p>@@delay@@</p><p class="hint">You can check the public videos on page two. We recorded the starts, review starts and reason for the delay.</p></div></details>
 </div>
 </section>
 <section>
@@ -97,7 +97,8 @@ function compare(manual, owner, rate, costs) {
   if (!values.every(x => Number.isFinite(x) && x >= 0)) return null;
   const minutes = manual - owner;
   const value = minutes / 60 * rate;
-  const net = Math.round((value - costs) * 100) / 100;
+  const difference = value - costs;
+  const net = Math.sign(difference) * Math.round(Math.abs(difference) * 100) / 100;
   if (!Number.isFinite(net)) return null;
   return {minutes, value, net};
 }
@@ -120,7 +121,8 @@ function render(mode) {
   const delta = usd.format(Math.abs(net));
   byId('net').textContent = net > 0 ? delta+' ahead per month' : net < 0 ? delta+' short per month' : 'Break-even on time';
   const time = minutes < 0 ? mins.format(-minutes)+' extra minutes' : mins.format(minutes)+' minutes freed';
-  byId('detail').textContent = time+'. Time value of '+usd.format(value)+' less '+usd.format(amounts[3])+' in extra costs.';
+  const threshold = value > 0 ? ' At this workload, the most your time alone can cover is '+usd.format(value)+' per month.' : ' The time saved cannot cover a positive monthly cost.';
+  byId('detail').textContent = time+'. '+usd.format(value)+' in time value less '+usd.format(amounts[3])+' in extra costs.'+threshold;
 }
 let illustrative = false;
 for (const el of fields) el.addEventListener('input', () => render(illustrative ? 'Edited example' : 'Your estimate'));

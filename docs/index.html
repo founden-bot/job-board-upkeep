@@ -56,14 +56,14 @@ blockquote{border-left:3px solid var(--border);padding-left:18px;margin:0}
 <div class="flow">
 <p class="tag">25 to 31 December 2026 • UTC</p>
 <h2 id="case">Four reviews on a live job board</h2>
-<p>Founden’s founder also runs AITraining.jobs, the job board in this case. On this board, a custom Founden autopilot rechecks published facts on a 48-hour schedule. Once set up, the schedule starts the work. Nobody had to request these four reviews in the task’s chat.</p>
+<p>Founden’s founder also runs AITraining.jobs, the job board in this case. On this board, a custom Founden autopilot rechecks published facts on a 48-hour schedule. Actual start times vary. The schedule started all four reviews. The owner sent no prompts in that task’s chat during this week.</p>
 </div>
 <div class="surface">
 <h3>Try the Trellis check</h3>
-<p>On page one of the PDF, open the Trellis employer record. Find <strong>applyUrl</strong>, then open the same address via “Apply page”. At our check the record loaded, but the form was gone. Read the closure note under “Board entry”.</p>
+<p>On page one of the PDF, open the Trellis employer record. Find <strong>applyUrl</strong>, then open the same address via “Apply page”. When we checked, the record loaded but the form was gone. Read the closure note under “Board entry”.</p>
 <p class="hint">Checked 1 January 2027. Public pages may change. A missing form alone can be temporary.</p>
 <details><summary>What changed in each review?</summary><div class="group"><article><div class="time">25 Dec 01:42</div><h3>Prolific</h3><p>The board listed 52 eligible countries and territories. The list fell to 50. The board updated the country guide to match.</p><p class="hint">Count the rows in the eligibility table.</p></article><article><div class="time">27 Dec 02:06</div><h3>Trellis</h3><p>A feed still showed an attorney contract. The employer’s application form and board both returned 404. The board marked the contract closed and kept the old pay as history. Its job list caught up separately.</p><p class="hint">Find the applyUrl in the public record. The record returned 200, but that address returned 404 (page missing).</p></article><article><div class="time">28 Dec 23:05</div><h3>Toloka</h3><p>A profile described 6,000+ active contributors. The new wording attributes a network of 10,000+ domain experts to Toloka. The two labels cover different groups, so this cannot show growth.</p><p class="hint">Look for “10k+” in the description of its expert network.</p></article><article><div class="time">31 Dec 02:38</div><h3>Wirestock</h3><p>The profile cited two photo projects as pay examples. One brief had disappeared. The board retired Project Vertex as a current example. It kept the $5 rate per approved set on the separate restoration brief.</p><p class="hint">Compare the old Project Vertex page with the last line of the restoration brief.</p></article><p class="hint">We selected one correction per run. Start times, earlier wording and triggers come from Founden’s records. Public pages let you check the results as they stand today. They can change, and they cannot tell you how much other work the owner did.</p></div></details>
-<details><summary>What happened when publishing ran late?</summary><div class="group"><p>A separate workflow made short films for the same board. Founden scheduled production and passed each film to the board for publishing. The board used its connected channel. This setup also used paid media tools.</p><article class="film"><div class="time">Start 29 Dec 20:09 · Handoff 29 Dec 20:40 · Public 30 Dec 14:33</div><p>The World&#x27;s First Robot Hotel Fired Its Robots. One Kept Answering a Man&#x27;s Snoring.</p></article><article class="film"><div class="time">Start 30 Dec 18:26 · Handoff 30 Dec 18:50 · Public 30 Dec 19:57</div><p>He Used an Invisible AI to Pass Amazon&#x27;s Coding Interview. Then Job Tests Changed.</p></article><article class="film"><div class="time">Start 31 Dec 19:24 · Handoff 31 Dec 21:46 · Public 31 Dec 21:54</div><p>An AI Was Asked About Taking Actors&#x27; Jobs. It Answered in His Voice.</p></article><p>The first film waited for space in a shared upload allowance. It went public the following day, 18 hours and 24 minutes after the scheduled start. That delay matters if you promise a sponsor a publication time.</p><p class="hint">You can check the public videos on page two. We recorded the starts, handoffs and reason for the delay.</p></div></details>
+<details><summary>What happened when publishing ran late?</summary><div class="group"><p>A separate workflow made short films for the same board. Founden made each film on a schedule. The board’s own task checked it and sent it back to Founden to post on the board’s channel. This used paid media tools.</p><article class="film"><div class="time">Start 29 Dec 20:09 · Review 29 Dec 20:40 · Public 30 Dec 14:33</div><p>The World&#x27;s First Robot Hotel Fired Its Robots. One Kept Answering a Man&#x27;s Snoring.</p></article><article class="film"><div class="time">Start 30 Dec 18:26 · Review 30 Dec 18:50 · Public 30 Dec 19:57</div><p>He Used an Invisible AI to Pass Amazon&#x27;s Coding Interview. Then Job Tests Changed.</p></article><article class="film"><div class="time">Start 31 Dec 19:24 · Review 31 Dec 21:46 · Public 31 Dec 21:54</div><p>An AI Was Asked About Taking Actors&#x27; Jobs. It Answered in His Voice.</p></article><p>The first film waited for space in a shared upload allowance. It went public the following day, 18 hours and 24 minutes after the scheduled start. That delay matters if you promise a sponsor a publication time.</p><p class="hint">You can check the public videos on page two. We recorded the starts, review starts and reason for the delay.</p></div></details>
 </div>
 </section>
 <section>
@@ -97,7 +97,8 @@ function compare(manual, owner, rate, costs) {
   if (!values.every(x => Number.isFinite(x) && x >= 0)) return null;
   const minutes = manual - owner;
   const value = minutes / 60 * rate;
-  const net = Math.round((value - costs) * 100) / 100;
+  const difference = value - costs;
+  const net = Math.sign(difference) * Math.round(Math.abs(difference) * 100) / 100;
   if (!Number.isFinite(net)) return null;
   return {minutes, value, net};
 }
@@ -120,7 +121,8 @@ function render(mode) {
   const delta = usd.format(Math.abs(net));
   byId('net').textContent = net > 0 ? delta+' ahead per month' : net < 0 ? delta+' short per month' : 'Break-even on time';
   const time = minutes < 0 ? mins.format(-minutes)+' extra minutes' : mins.format(minutes)+' minutes freed';
-  byId('detail').textContent = time+'. Time value of '+usd.format(value)+' less '+usd.format(amounts[3])+' in extra costs.';
+  const threshold = value > 0 ? ' At this workload, the most your time alone can cover is '+usd.format(value)+' per month.' : ' The time saved cannot cover a positive monthly cost.';
+  byId('detail').textContent = time+'. '+usd.format(value)+' in time value less '+usd.format(amounts[3])+' in extra costs.'+threshold;
 }
 let illustrative = false;
 for (const el of fields) el.addEventListener('input', () => render(illustrative ? 'Edited example' : 'Your estimate'));

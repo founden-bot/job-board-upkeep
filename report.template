@@ -36,7 +36,7 @@ a{color:#004BE6;font-weight:600;text-underline-offset:2px}
 <p>@@story@@</p>
 <div class="blocks">@@films@@</div>
 <aside>@@delay@@</aside>
-<p class="hint">Open each title to check the video and publication date. Times are UTC, shown to the minute. We read publication times from the videos. The schedule, handoffs and reason for the delay come from our own records.</p>
+<p class="hint">Open each title to check the video and publication date. Times are UTC, shown to the minute. We read publication times from the videos. The schedule, review starts and reason for the delay come from our own records.</p>
 <h2>What you still do as owner</h2>
 <div class="roles">@@bounds@@</div>
 <h2>Would the time cover your monthly cost?</h2>

@@ -15,10 +15,10 @@ plans = "https://founden.ai/plans?utm_source=github&utm_medium=resource&utm_camp
 period = f'25 to 31 December {data["year"]} • {data["clock"]}'
 stamp = f'Checked {data["checked"]}'
 credit = data["disclosure"]
-who = "On this board, a custom Founden autopilot rechecks published facts on a 48-hour schedule. Once set up, the schedule starts the work. Nobody had to request these four reviews in the task’s chat."
+who = "On this board, a custom Founden autopilot rechecks published facts on a 48-hour schedule. Actual start times vary. The schedule started all four reviews. The owner sent no prompts in that task’s chat during this week."
 scope = "We selected one correction per run. Start times, earlier wording and triggers come from Founden’s records. Public pages let you check the results as they stand today. They can change, and they cannot tell you how much other work the owner did."
 delay = "The first film waited for space in a shared upload allowance. It went public the following day, 18 hours and 24 minutes after the scheduled start. That delay matters if you promise a sponsor a publication time."
-story = "A separate workflow made short films for the same board. Founden scheduled production and passed each film to the board for publishing. The board used its connected channel. This setup also used paid media tools."
+story = "A separate workflow made short films for the same board. Founden made each film on a schedule. The board’s own task checked it and sent it back to Founden to post on the board’s channel. This used paid media tools."
 bounds = [
     ("Set the rules", "You choose what to check, when to run it and what can go live. Start with a report. Decide how much evidence a closure needs before allowing edits."),
     ("Keep access working", "You connect accounts, complete personal sign-ins and approve spending or commitments. This setup used the Mac app and an AI subscription. The Mac must be available to run it. Cloud work needs credits."),
@@ -37,7 +37,7 @@ def row(r, linked):
     return f'<article><div class="time">{r["start"]}</div><h3>{e(r["name"])}</h3><p>{e(r["before"])} {e(r["after"])}</p><p class="hint">{e(r["check"])}</p>{footer}</article>'
 def film(r, linked):
     title = anchor(r["title"],r["url"]) if linked else e(r["title"])
-    return f'<article class="film"><div class="time">Start {r["start"]} · Handoff {r["handoff"]} · Public {r["public"]}</div><p>{title}</p></article>'
+    return f'<article class="film"><div class="time">Start {r["start"]} · Review {r["review_start"]} · Public {r["public"]}</div><p>{title}</p></article>'
 def render(file, dest, linked):
     doc=read(file)
     tokens = dict(logo=brand, period=period, stamp=stamp, credit=credit, who=who, scope=scope,
@@ -80,9 +80,9 @@ The [source record](record.json) includes the raw addresses. To recheck the two 
 {story} {delay}
 
 """
-    for rec in posts: m+=f"""- {rec['title']} Start {rec['start']}, handoff {rec['handoff']}, public {rec['public']} UTC.\n"""
+    for rec in posts: m+=f"""- {rec['title']} Start {rec['start']}, review {rec['review_start']}, public {rec['public']} UTC.\n"""
     m+=f"""
-The film links in the PDF open the published videos. Publication dates are public. The start, handoff and reason for the delay are from our own records.
+The film links in the PDF open the published videos. Publication dates are public. The start times for production and review and the reason for the delay are from our own records.
 
 ## Test one task on your business
 
