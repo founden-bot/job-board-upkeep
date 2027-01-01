@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Should you pay for job board upkeep? Check four corrections on a real board, then compare your monthly cost against time freed after review. Works offline.">
+<title>Is job board upkeep worth paying for? | Founden</title>
+<link rel="canonical" href="https://founden-bot.github.io/job-board-upkeep/">
+<style>
+:root{--ink:#1b2340;--muted:#5a6385;--border:#d6e2f5;--navy:#001052;--accent:#004BE6;--pale:#ECF3FB}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.53 "Avenir Next","Helvetica Neue",Arial,sans-serif;overflow-wrap:anywhere}
+main,header,footer{width:min(100% - 36px,720px);margin-inline:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+header,footer,.actions,.input,.outcome{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding-block:24px;border-bottom:1px solid var(--border)}header img{width:142px;max-width:48%}
+footer{padding-block:26px 56px;font-size:15px}
+main,.intro,section,.flow,.fields,article,.surface,.result,.group{display:flex;flex-direction:column}
+main{padding-block:44px;gap:40px}.intro,section{gap:18px}.flow,.group{gap:12px}
+h1,h2,h3,p{margin:0}h1,h2,h3,strong,summary{font-weight:600;line-height:1.14;color:var(--navy)}
+h1{font-size:clamp(34px,6.6vw,56px);letter-spacing:-.043em;max-width:21ch;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,34px);letter-spacing:-.03em}h3{font-size:21px}
+.tag,.time{font-size:13px;font-weight:600;letter-spacing:.085em;text-transform:uppercase;color:var(--muted)}
+.time{font-variant-numeric:tabular-nums;letter-spacing:.05em}
+.surface{padding:clamp(17px,4vw,28px);gap:14px;border:1px solid var(--border);border-radius:20px}
+.hint,small{font-size:16px;color:var(--muted)}small{display:block;font-weight:400}
+.lead{font-size:20px;line-height:1.46}
+.actions{justify-content:flex-start;flex-wrap:wrap;gap:12px 20px}
+.actions a,.actions button,header a{font-size:16px;font-weight:600}
+button,a.primary{background:#fff;font:inherit;color:var(--ink);border:0;padding:0;text-underline-offset:.2em;cursor:pointer;text-decoration:underline}
+a.primary,button.primary{background:var(--accent);color:white;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:12px 21px;border-radius:12px;min-height:48px;font-weight:600}
+button:hover,a:hover{text-decoration-thickness:2px}
+.primary:hover{background:var(--navy)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+details,footer{border-top:1px solid var(--border)}
+summary{cursor:pointer;padding-block:19px;line-height:1.35}
+article{gap:6px;border-left:3px solid var(--border);padding-left:17px}
+.group{gap:20px;padding:4px 0 18px}.film{gap:4px}
+.input{padding-block:15px;border-bottom:1px solid var(--border);font-weight:600}
+input{font:inherit;color:var(--ink);text-align:right;width:9rem;max-width:41%;min-width:0;flex-shrink:0;padding:11px 8px;border:1px solid #8494af;border-radius:10px;background:white}
+input:user-invalid{outline:2px solid var(--ink)}
+.result{background:var(--pale);border-radius:16px;padding:20px;gap:8px}
+.outcome{font-size:clamp(24px,4.2vw,32px);line-height:1.2;font-weight:600;font-variant-numeric:tabular-nums}
+[hidden]{display:none}
+blockquote{border-left:3px solid var(--border);padding-left:18px;margin:0}
+@media(max-width:480px){body{font-size:16px}.input{align-items:flex-start;flex-direction:column;gap:8px}input{width:100%;max-width:100%;text-align:left}header img{width:117px}.lead{font-size:18px}.actions{gap:14px}main{padding-block:30px;gap:28px}.actions .primary{width:100%}footer{flex-wrap:wrap}}
+@media print{body{font-size:11pt}main{gap:18px;padding:12px 0}.actions,header a,footer,details:not([open]){display:none}article,.input,.result,.surface{break-inside:avoid}h1{font-size:24pt}h2{font-size:16pt}.input{flex-direction:row}input{width:8em}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head>
+<body>
+<header><img alt="Founden" src="@@logo@@"><a href="#cost">Monthly cost</a></header>
+<main>
+<div class="intro">
+<p class="tag">Job board operations</p>
+<h1>Is upkeep worth paying for?</h1>
+<p class="lead">An attorney job still appeared in the employer’s feed. A candidate clicking Apply reached a missing page. Counting listings would have missed it.</p>
+<div class="actions"><a class="primary" href="field-notes.pdf">Check the evidence (PDF)</a><a href="#cost">Use my numbers</a></div>
+</div>
+<section aria-labelledby="case">
+<div class="flow">
+<p class="tag">@@period@@</p>
+<h2 id="case">Four reviews on a live job board</h2>
+<p>@@credit@@ @@who@@</p>
+</div>
+<div class="surface">
+<h3>Try the Trellis check</h3>
+<p>On page one of the PDF, open the Trellis employer record. Find <strong>applyUrl</strong>, then open the same address via “Apply page”. At our check the record loaded, but the form was gone. Read the closure note under “Board entry”.</p>
+<p class="hint">@@stamp@@. Public pages may change. A missing form alone can be temporary.</p>
+<details><summary>What changed in each review?</summary><div class="group">@@checks@@<p class="hint">@@scope@@</p></div></details>
+<details><summary>What happened when publishing ran late?</summary><div class="group"><p>@@story@@</p>@@films@@<p>@@delay@@</p><p class="hint">You can check the public videos on page two. We recorded the starts, handoffs and reason for the delay.</p></div></details>
+</div>
+</section>
+<section>
+<h2>What stays with you</h2>
+<div class="flow">@@bounds@@</div>
+<p class="hint">These were custom tasks. A site can stay online while its next review is waiting for credits or access.</p>
+<details><summary>Try a first review without changing your site</summary><div class="flow"><p>In Founden, open Autopilots for your company. Give it a task and choose when to run it. Here is an example to adapt.</p><blockquote>@@trial@@</blockquote><p>Use “Run once now” to check the report. Runs use credits. Pause the task if you need to adjust it. Compare each result with the page a candidate sees.</p></div></details>
+</section>
+<section id="cost" aria-labelledby="compare">
+<h2 id="compare">Compare one month of work</h2>
+<p>Use months with a similar number of listings. Include setup in your first month. Your entries stay on this page and disappear when you reload.</p>
+<div class="actions"><button type="button" id="sample">Load example</button><button type="button" id="clear">Clear</button><a href="review-log.csv" download>Get a blank log (CSV)</a></div>
+<div class="fields">
+<label class="input"><span>Time doing it manually <small>Minutes per month</small></span><input id="manual" type="number" min="0" required step="any" inputmode="decimal" autocomplete="off"></label>
+<label class="input"><span>Time you still spend <small>Minutes for setup, review and corrections</small></span><input id="owner" type="number" min="0" required step="any" inputmode="decimal" autocomplete="off"></label>
+<label class="input"><span>Value of an hour you free up <small>USD per hour you can put to other use</small></span><input id="rate" type="number" min="0" required step="any" inputmode="decimal" autocomplete="off"></label>
+<label class="input"><span>Extra monthly cost <small>USD for the plan, any extra AI subscription, credits, media and fees combined</small></span><input id="costs" type="number" min="0" required step="any" inputmode="decimal" autocomplete="off"></label>
+</div>
+<div class="result" aria-live="polite" aria-atomic="true">
+<p class="tag" id="mode">Your estimate</p><p class="outcome" id="net">Enter all four amounts</p><p id="detail">Include zeroes where they apply.</p>
+</div>
+<p class="hint">We subtract the minutes you still spend, divide by 60, multiply by your hourly value, then subtract the extra monthly cost. This estimates time value only. It cannot predict income or the value of avoiding errors.</p>
+<div class="actions"><a class="primary" id="plans" href="@@plans@@">Check Founden plans</a><button type="button" id="print">Print my comparison</button></div>
+</section>
+</main>
+<footer><span>@@stamp@@</span><a href="field-notes.pdf">Open field notes (PDF)</a></footer>
+<script>
+'use strict';
+function compare(manual, owner, rate, costs) {
+  const values = [manual, owner, rate, costs];
+  if (!values.every(x => Number.isFinite(x) && x >= 0)) return null;
+  const minutes = manual - owner;
+  const value = minutes / 60 * rate;
+  const net = Math.round((value - costs) * 100) / 100;
+  if (!Number.isFinite(net)) return null;
+  return {minutes, value, net};
+}
+const byId = id => document.getElementById(id);
+const fields = ['manual','owner','rate','costs'].map(byId);
+const usd = new Intl.NumberFormat('en-US', {style:'currency',currency:'USD'});
+const mins = new Intl.NumberFormat('en-US', {maximumFractionDigits:2});
+function render(mode) {
+  byId('mode').textContent = mode;
+  const amounts = fields.map(x => x.valueAsNumber);
+  const invalid = fields.some(x => x.validity.badInput || x.validity.rangeUnderflow);
+  const result = compare(...amounts);
+  if (!result) {
+    const incomplete = fields.some(x => x.value === '');
+    byId('net').textContent = invalid ? 'Check your entries' : incomplete ? 'Enter all four amounts' : 'Amount too large';
+    byId('detail').textContent = invalid ? 'Use zero or a positive number in each field.' : incomplete ? 'Include zeroes where they apply.' : 'Use smaller figures.';
+    return;
+  }
+  const {minutes, value, net} = result;
+  const delta = usd.format(Math.abs(net));
+  byId('net').textContent = net > 0 ? delta+' ahead per month' : net < 0 ? delta+' short per month' : 'Break-even on time';
+  const time = minutes < 0 ? mins.format(-minutes)+' extra minutes' : mins.format(minutes)+' minutes freed';
+  byId('detail').textContent = time+'. Time value of '+usd.format(value)+' less '+usd.format(amounts[3])+' in extra costs.';
+}
+let illustrative = false;
+for (const el of fields) el.addEventListener('input', () => render(illustrative ? 'Edited example' : 'Your estimate'));
+byId('sample').onclick = () => {
+  illustrative = true;
+  fields.forEach((f,i) => {f.value = [300,90,40,85][i];});
+  render('Example only · hypothetical costs');
+};
+byId('clear').onclick = () => {
+  illustrative = false;
+  fields.forEach(f => {f.value='';});
+  render('Your estimate');
+  fields[0].focus();
+};
+byId('print').onclick = () => window.print();
+const via = new URLSearchParams(location.search).get('via');
+if (['bluesky','commune','doctor','notes','readme','release','owner'].includes(via)) {
+  const link = byId('plans');
+  const dest = new URL(link.href);
+  dest.searchParams.set('utm_content','worksheet_'+via);
+  link.href = dest.href;
+}
+</script>
+</body></html>

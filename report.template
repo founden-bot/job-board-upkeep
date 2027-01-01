@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>What changed on a live job board | Founden</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#1b2340;background:white;font:11pt/1.39 "Avenir Next","Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{padding:14mm 17mm 13mm;width:210mm;height:297mm;display:flex;flex-direction:column;gap:3.7mm;break-after:page}
+section:last-of-type{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #d6e2f5;padding-bottom:4mm}
+img{width:37mm}
+footer{margin-top:auto;color:#5a6385;font-size:9.5pt;gap:4mm;border-top:1px solid #d6e2f5;padding-top:3mm}
+h1,h2,h3,p{margin:0}h1,h2,h3,strong{color:#001052;font-weight:600}
+h1{font-size:23pt;line-height:1.17;letter-spacing:-.7pt}h2{font-size:16pt}h3{font-size:12.3pt}
+.tag,.time{color:#004BE6;text-transform:uppercase;font-size:9pt;letter-spacing:1.15pt;font-weight:600}
+.time{float:right;letter-spacing:.5pt}.film .time{float:none;margin-bottom:.8mm}
+aside{background:#ECF3FB;border-radius:4mm;padding:3.2mm 4mm}
+.blocks{display:flex;flex-direction:column;gap:3mm}
+article{border:1px solid #d6e2f5;border-radius:3mm;padding:2.5mm 4mm;break-inside:avoid}
+.hint{color:#5a6385;font-size:10pt}.refs{display:flex;gap:6mm;font-size:10pt;margin-top:.7mm}
+a{color:#004BE6;font-weight:600;text-underline-offset:2px}
+.roles{display:grid;gap:2mm}
+</style>
+<section>
+<header><img alt="Founden" src="@@logo@@"><span class="tag">Field notes &nbsp; / &nbsp; @@period@@</span></header>
+<h1>The job was listed. The application was gone.</h1>
+<p>@@credit@@ @@who@@</p>
+<aside><strong>Try the Trellis check below.</strong> Open the employer record, find the attorney role and follow its application address. Then read the board entry. One missing page alone can be temporary.</aside>
+<div class="blocks">@@checks@@</div>
+<p class="hint">@@scope@@</p>
+<footer><span>@@stamp@@ · Open the underlined sources to check them yourself.</span><span>01 / 02</span></footer>
+</section>
+<section>
+<header><img alt="Founden" src="@@logo@@"><span class="tag">Field notes &nbsp; / &nbsp; @@period@@</span></header>
+<h1>What happens when a run is late?</h1>
+<p>@@story@@</p>
+<div class="blocks">@@films@@</div>
+<aside>@@delay@@</aside>
+<p class="hint">Open each title to check the video and publication date. Times are UTC, shown to the minute. We read publication times from the videos. The schedule, handoffs and reason for the delay come from our own records.</p>
+<h2>What you still do as owner</h2>
+<div class="roles">@@bounds@@</div>
+<h2>Would the time cover your monthly cost?</h2>
+<p>Take the hours you spend doing this by hand. Subtract time for setup, review and corrections. Multiply the remaining hours by what you can use them for. Compare that value with the extra cost of the plan, AI subscription, credits, media and any fees.</p>
+<p><a href="https://founden-bot.github.io/job-board-upkeep/?via=notes">Use the monthly worksheet</a> &nbsp; · &nbsp; <a href="@@plans@@">Check Founden plans and credit terms</a></p>
+<footer><span>@@stamp@@ · AITraining.jobs is run by Founden’s founder.</span><span>02 / 02</span></footer>
+</section></html>

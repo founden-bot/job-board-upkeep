@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "name": "Prolific",
+      "start": "25 Dec 01:42",
+      "before": "The board listed 52 eligible countries and territories.",
+      "after": "The list fell to 50. The board updated the country guide to match.",
+      "board": "https://aitraining.jobs/platforms/prolific/countries",
+      "check": "Count the rows in the eligibility table.",
+      "source": "https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific"
+    },
+    {
+      "name": "Trellis",
+      "start": "27 Dec 02:06",
+      "before": "A feed still showed an attorney contract. The employer’s application form and board both returned 404.",
+      "after": "The board marked the contract closed and kept the old pay as history. Its job list caught up separately.",
+      "board": "https://aitraining.jobs/platforms/trellis",
+      "check": "Find the applyUrl in the public record. The record returned 200, but that address returned 404 (page missing).",
+      "source": "https://jobs.lever.co/trellis/62755971-3271-4e33-aa37-759d48962f6d/apply",
+      "feed": "https://api.lever.co/v0/postings/trellis/62755971-3271-4e33-aa37-759d48962f6d",
+      "role": "REMOTE Document Review / Verdict Classification Attorney"
+    },
+    {
+      "name": "Toloka",
+      "start": "28 Dec 23:05",
+      "before": "A profile described 6,000+ active contributors.",
+      "after": "The new wording attributes a network of 10,000+ domain experts to Toloka. The two labels cover different groups, so this cannot show growth.",
+      "board": "https://aitraining.jobs/platforms/toloka",
+      "check": "Look for “10k+” in the description of its expert network.",
+      "source": "https://toloka.ai/"
+    },
+    {
+      "name": "Wirestock",
+      "start": "31 Dec 02:38",
+      "before": "The profile cited two photo projects as pay examples. One brief had disappeared.",
+      "after": "The board retired Project Vertex as a current example. It kept the $5 rate per approved set on the separate restoration brief.",
+      "board": "https://aitraining.jobs/platforms/wirestock",
+      "check": "Compare the old Project Vertex page with the last line of the restoration brief.",
+      "source": "https://wirestock.io/creators/jobs-projects/submission-guideline-old-photo-restoration",
+      "previous": "https://wirestock.io/project-vertex"
+    }
+  ],
+  "posts": [
+    {
+      "start": "29 Dec 20:09",
+      "public": "30 Dec 14:33",
+      "title": "The World's First Robot Hotel Fired Its Robots. One Kept Answering a Man's Snoring.",
+      "url": "https://youtube.com/shorts/OIGOlWF-Bc4",
+      "handoff": "29 Dec 20:40"
+    },
+    {
+      "start": "30 Dec 18:26",
+      "public": "30 Dec 19:57",
+      "title": "He Used an Invisible AI to Pass Amazon's Coding Interview. Then Job Tests Changed.",
+      "url": "https://youtube.com/shorts/QZ52MaRrJxU",
+      "handoff": "30 Dec 18:50"
+    },
+    {
+      "start": "31 Dec 19:24",
+      "public": "31 Dec 21:54",
+      "title": "An AI Was Asked About Taking Actors' Jobs. It Answered in His Voice.",
+      "url": "https://youtube.com/shorts/pEFBd74AKno",
+      "handoff": "31 Dec 21:46"
+    }
+  ],
+  "year": 2026,
+  "clock": "UTC",
+  "checked": "1 January 2027",
+  "board": "AITraining.jobs",
+  "disclosure": "Founden’s founder also runs AITraining.jobs, the job board in this case."
+}
